@@ -325,9 +325,3 @@ This project demonstrates practical experience with:
 **Supritha Gunaga**
 
 Computer Science Engineering Student
-
----
-
-## ⭐ Project
-
-If you find this project useful or interesting, consider giving the repository a star on GitHub.
