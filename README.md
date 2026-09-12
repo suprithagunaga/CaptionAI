@@ -24,22 +24,22 @@ The application supports **automatic and prompt-guided caption generation**, alo
 
 ## ✨ Features
 
-* Upload images from your computer
-* Drag-and-drop image upload
-* Preview images before caption generation
-* Automatic AI image captioning
-* Optional prompt-guided caption generation
-* BLIP Large vision-language model
-* Beam search for improved caption generation
-* Image validation
-* Loading state during AI processing
-* Caption generation time tracking
-* Caption history stored in SQLite
-* View previous generated captions
-* Retrieve individual caption records
-* Delete individual caption records
-* Clear caption history
-* Responsive web interface
+- Upload images from your computer
+- Drag-and-drop image upload
+- Preview images before caption generation
+- Automatic AI image captioning
+- Optional prompt-guided caption generation
+- BLIP Large vision-language model
+- Beam search for improved caption generation
+- Image validation
+- Loading state during AI processing
+- Caption generation time tracking
+- Caption history stored in SQLite
+- View previous generated captions
+- Retrieve individual caption records
+- Delete individual caption records
+- Clear caption history
+- Responsive web interface
 
 ---
 
@@ -49,8 +49,8 @@ CaptionAI uses the **BLIP Large** vision-language model from Hugging Face Transf
 
 BLIP combines:
 
-* Computer vision for understanding image content
-* Transformer-based language modeling for generating text
+- Computer vision for understanding image content
+- Transformer-based language modeling for generating text
 
 The model processes an input image and generates a natural-language description of the visual content.
 
@@ -76,9 +76,11 @@ Generated Caption
 Save Caption to SQLite
         ↓
 Display Result to User
+```
 
 For prompt-guided captioning:
 
+```text
 Image + Optional Text Prompt
             ↓
       BLIP Processor
@@ -88,25 +90,42 @@ Image + Optional Text Prompt
     Caption Generation
             ↓
        Final Caption
-🛠️ Technology Stack
-Frontend
-HTML5
-CSS3
-JavaScript
-Backend
-Python
-Flask
-SQLite
-AI / Deep Learning
-PyTorch
-Hugging Face Transformers
-BLIP Large
-Pillow
-Development Tools
-Visual Studio Code
-Git
-GitHub
-📂 Project Structure
+```
+
+---
+
+## 🛠️ Technology Stack
+
+### Frontend
+
+- HTML5
+- CSS3
+- JavaScript
+
+### Backend
+
+- Python
+- Flask
+- SQLite
+
+### AI / Deep Learning
+
+- PyTorch
+- Hugging Face Transformers
+- BLIP Large
+- Pillow
+
+### Development Tools
+
+- Visual Studio Code
+- Git
+- GitHub
+
+---
+
+## 📂 Project Structure
+
+```text
 Image-Captioning-Project/
 │
 ├── app.py
@@ -134,70 +153,111 @@ Image-Captioning-Project/
 └── static/
     ├── style.css
     └── script.js
+```
 
-The SQLite database is created locally when the application runs and is intentionally excluded from the Git repository.
+> The SQLite database is created locally when the application runs and is intentionally excluded from the Git repository.
 
-💾 Caption History
+---
 
-CaptionAI uses SQLite to maintain a history of generated captions.
+## 💾 Caption History
+
+CaptionAI uses **SQLite** to maintain a history of generated captions.
 
 Each history record can contain:
 
-Filename
-Generated caption
-User prompt
-Captioning mode
-Generation time
-Image URL
-Creation timestamp
+- Filename
+- Generated caption
+- User prompt
+- Captioning mode
+- Generation time
+- Image URL
+- Creation timestamp
 
 The application also provides operations to:
 
-Retrieve caption history
-Retrieve a caption by ID
-Delete a caption
-Clear caption history
-⚙️ Installation
-1. Clone the repository
+- Retrieve caption history
+- Retrieve a caption by ID
+- Delete a caption
+- Clear caption history
+
+---
+
+## ⚙️ Installation
+
+### 1. Clone the repository
+
+```bash
 git clone <YOUR-GITHUB-REPOSITORY-URL>
 cd Image-Captioning-Project
-2. Create a virtual environment
+```
+
+### 2. Create a virtual environment
+
+```bash
 python -m venv venv
-3. Activate the virtual environment
-Windows PowerShell
+```
+
+### 3. Activate the virtual environment
+
+#### Windows PowerShell
+
+```powershell
 .\venv\Scripts\Activate.ps1
-Windows Command Prompt
+```
+
+#### Windows Command Prompt
+
+```cmd
 venv\Scripts\activate
-4. Install dependencies
+```
+
+### 4. Install dependencies
+
+```bash
 pip install -r requirements.txt
-5. Run the application
+```
+
+### 5. Run the application
+
+```bash
 python app.py
+```
 
 Open the application in your browser:
 
+```text
 http://127.0.0.1:5000
-💬 Prompt-Guided Captioning
+```
+
+---
+
+## 💬 Prompt-Guided Captioning
 
 CaptionAI can generate captions with or without an optional text prompt.
 
-Without a prompt
+### Without a Prompt
 
 The model analyzes the image and automatically generates a caption.
 
-With a prompt
+### With a Prompt
 
 The user can provide additional instructions to guide caption generation.
 
 Example:
 
+```text
 Describe the animals and their interaction in this image.
+```
 
 This allows the application to demonstrate both standard image captioning and conditional image-to-text generation.
 
-🔬 Deep Learning Pipeline
+---
+
+## 🔬 Deep Learning Pipeline
 
 The application follows a simple image-to-text pipeline:
 
+```text
 Input Image
     ↓
 Image Preprocessing
@@ -211,48 +271,61 @@ Transformer-Based Text Generation
 Beam Search
     ↓
 Natural Language Caption
-⚠️ Limitations
+```
+
+---
+
+## ⚠️ Limitations
 
 AI-generated captions may not always perfectly describe an image.
 
 Performance can be affected by:
 
-Image quality
-Low-resolution images
-Complex scenes
-Unusual objects
-Multiple objects interacting
-Ambiguous visual information
-Limitations of the pretrained model
+- Image quality
+- Low-resolution images
+- Complex scenes
+- Unusual objects
+- Multiple objects interacting
+- Ambiguous visual information
+- Limitations of the pretrained model
 
 The generated caption should therefore be considered an AI interpretation rather than guaranteed ground truth.
 
-🚀 Future Enhancements
-Multi-language caption generation
-Voice output for generated captions
-Download captions as text files
-User authentication
-Advanced image quality analysis
-Cloud deployment
-Mobile application
-Additional vision-language models
-Improved caption evaluation metrics
-🎯 Learning Outcomes
+---
+
+## 🚀 Future Enhancements
+
+- Multi-language caption generation
+- Voice output for generated captions
+- Download captions as text files
+- User authentication
+- Advanced image quality analysis
+- Cloud deployment
+- Mobile application
+- Additional vision-language models
+- Improved caption evaluation metrics
+
+---
+
+## 🎯 Learning Outcomes
 
 This project demonstrates practical experience with:
 
-Deep Learning model integration
-Computer Vision
-Vision-Language Models
-Natural Language Generation
-Hugging Face Transformers
-PyTorch
-Flask REST-based backend development
-SQLite database integration
-Frontend development
-Git and GitHub
-👩‍💻 Author
+- Deep Learning model integration
+- Computer Vision
+- Vision-Language Models
+- Natural Language Generation
+- Hugging Face Transformers
+- PyTorch
+- Flask REST-based backend development
+- SQLite database integration
+- Frontend development
+- Git and GitHub
 
-Supritha Gunaga
+---
+
+## 👩‍💻 Author
+
+**Supritha Gunaga**
 
 Computer Science Engineering Student
